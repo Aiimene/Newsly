@@ -1,0 +1,296 @@
+{
+  "users": [
+    {
+      "id": "faf1d5f3-f47a-4274-a5a5-c46d025ba530",
+      "email": "newuser_demo@example.com",
+      "username": "newuser_demo",
+      "password_hash": "$2a$10$3x5qW4jRapnVg3IUw.z1vuhNdiqBPu4mQ6mEvyM6AN1cS02LtfaJO",
+      "full_name": null,
+      "avatar_url": null,
+      "bio": null,
+      "created_at": "2026-04-09T00:37:57.987Z",
+      "updated_at": "2026-04-09T00:37:57.987Z"
+    },
+    {
+      "id": "06d4700f-e820-4f0f-83d6-5e82dc52ba4a",
+      "email": "zakarya.ayyoub.souiki@gmail.com",
+      "username": "Zaki",
+      "password_hash": "$2a$10$gMe3U7HH49wJlyaABdXjo.qOtI7Z5hshgjdNLLjOQ21n6cPdVKluG",
+      "full_name": null,
+      "avatar_url": null,
+      "bio": null,
+      "created_at": "2026-04-09T00:38:36.523Z",
+      "updated_at": "2026-04-09T00:38:36.523Z"
+    },
+    {
+      "id": "462d6441-6d04-491c-b676-b1052d11c899",
+      "email": "authfixed2@example.com",
+      "username": "authfixed2",
+      "password_hash": "$2a$10$JilI9UgUEjmd/RC8q1eThu5FHG9MuasBI0KQ89pIj3/QPSLh9RAdG",
+      "created_at": "2026-04-09T01:02:30.845Z",
+      "updated_at": "2026-04-09T01:02:30.845Z"
+    },
+    {
+      "id": "5e2fdec2-7d73-4203-839c-5ec8c451c267",
+      "email": "ayoubsouiki888@gmail.com",
+      "username": "ayyoub",
+      "password_hash": "$2a$10$5Z1O.IlzUTjCwj3lWVYKKu141CxbbbJnjtthlfahm7S6gqrhi/64e",
+      "created_at": "2026-04-15T20:45:31.783Z",
+      "updated_at": "2026-04-15T20:45:31.783Z"
+    },
+    {
+      "id": "70ef4b75-a054-4549-8d4a-27494afc2d87",
+      "email": "you@example.com",
+      "username": "ayyoub_elsghir",
+      "password_hash": "$2a$10$OzemJMPOqwt8IpXEyeSOI.3dhMpPaiCCsA6tdjsOOeiFd2UmDMcVq",
+      "created_at": "2026-04-19T17:06:52.690Z",
+      "updated_at": "2026-04-19T17:06:52.690Z"
+    },
+    {
+      "id": "6e6d59a0-0c1f-4b31-ab2a-cd4c94e58b09",
+      "email": "zakarya@gmail.com",
+      "username": "zaki_13",
+      "password_hash": "$2a$10$VLcKmxYc/7AhyhleD9EyaOBBxWbay0oMHm1t2FCKC9zpia3ppswHO",
+      "created_at": "2026-04-29T18:08:11.606Z",
+      "updated_at": "2026-04-29T18:08:11.606Z"
+    },
+    {
+      "id": "a9e4f0aa-afce-4800-819c-73435f3201a6",
+      "email": "mohamed@gmail.com",
+      "username": "mohamed",
+      "password_hash": "$2a$10$DQIUnzfhyZEHDAIVIPItzePm6efQVUrQF/XGBti74m4WEcz4129Uu",
+      "created_at": "2026-04-29T18:10:12.302Z",
+      "updated_at": "2026-04-29T18:10:12.302Z"
+    },
+    {
+      "id": "fead547e-32ca-4af6-ab2c-d598beda56c4",
+      "email": "zakarya.ayyoub.souiki.dz@gmail.com",
+      "username": "zakarya_souiki",
+      "password_hash": "$2a$10$vXKJ57IVXOhHNxypkCkyg.9stz0OE3tOrOTPjw5.2TTsxsTEb2oVy",
+      "created_at": "2026-04-29T18:16:55.613Z",
+      "updated_at": "2026-04-29T18:16:55.613Z"
+    },
+    {
+      "id": "8dd4acb4-a8c6-4596-bec1-8115586c226d",
+      "email": "yacine@gmail.com",
+      "username": "yacine_c",
+      "password_hash": "$2a$10$EzqIyoeJxOBiy1IuWwfX9.Pii7QD/GvQX79LRUiEZpm9s2FRv6vxy",
+      "created_at": "2026-04-29T18:47:47.071Z",
+      "updated_at": "2026-04-29T18:47:47.071Z"
+    },
+    {
+      "id": "97103944-cd1c-4221-bc5d-51f763ac3c0b",
+      "email": "fayssal@g.com",
+      "username": "cs_go",
+      "password_hash": "$2a$10$4PsVE3hfGp5EpUZlhrGYguh.zV8xsa.iqH/B5raZLy9NJaFI1OlFW",
+      "created_at": "2026-04-30T00:11:55.120Z",
+      "updated_at": "2026-04-30T00:24:23.310Z"
+    },
+    {
+      "id": "d91261cf-0cc7-4f4d-99f0-72a5f30ee259",
+      "email": "you@gmail.com",
+      "username": "types",
+      "password_hash": "$2a$10$GxKXNgVsfo7tKIApyuQVXuFZckarbcMCE.nFdAMYPWdH/PXaCI.vG",
+      "created_at": "2026-04-30T02:06:12.353Z",
+      "updated_at": "2026-04-30T02:06:12.353Z"
+    },
+    {
+      "id": "4a8fb781-c65d-4592-a36f-d583a40ef136",
+      "email": "youtypehsi@gmail.com",
+      "username": "typeshpzodagsqvxw",
+      "password_hash": "$2a$10$U5avxc8lqIlgeXCbfGVJS.ykHEQylGGJj7CuqycWZ0PiiOFJVd7B6",
+      "created_at": "2026-04-30T02:07:21.305Z",
+      "updated_at": "2026-04-30T02:07:21.305Z"
+    },
+    {
+      "id": "2b55e6d9-9b79-4b5a-a249-3dd91a8c682c",
+      "email": "ezafdsqFqv@gmail.com",
+      "username": "aedvqsfSQD",
+      "password_hash": "$2a$10$7pe12kMIzKyn4UQFMjJnIuNaN7R0F13Y7uSy9vA.jsKQz2sb22diK",
+      "created_at": "2026-04-30T02:58:12.723Z",
+      "updated_at": "2026-04-30T02:58:12.723Z"
+    }
+  ],
+  "preferences": [
+    {
+      "user_id": "faf1d5f3-f47a-4274-a5a5-c46d025ba530",
+      "category_id": 1,
+      "created_at": "2026-04-09T00:38:07.135Z"
+    },
+    {
+      "user_id": "faf1d5f3-f47a-4274-a5a5-c46d025ba530",
+      "category_id": 4,
+      "created_at": "2026-04-09T00:38:07.135Z"
+    },
+    {
+      "user_id": "faf1d5f3-f47a-4274-a5a5-c46d025ba530",
+      "category_id": 10,
+      "created_at": "2026-04-09T00:38:07.135Z"
+    },
+    {
+      "user_id": "06d4700f-e820-4f0f-83d6-5e82dc52ba4a",
+      "category_id": 9,
+      "created_at": "2026-04-09T11:17:15.787Z"
+    },
+    {
+      "user_id": "06d4700f-e820-4f0f-83d6-5e82dc52ba4a",
+      "category_id": 10,
+      "created_at": "2026-04-09T11:17:15.787Z"
+    },
+    {
+      "user_id": "06d4700f-e820-4f0f-83d6-5e82dc52ba4a",
+      "category_id": 4,
+      "created_at": "2026-04-09T11:17:15.787Z"
+    },
+    {
+      "user_id": "06d4700f-e820-4f0f-83d6-5e82dc52ba4a",
+      "category_id": 2,
+      "created_at": "2026-04-09T11:17:15.787Z"
+    },
+    {
+      "user_id": "06d4700f-e820-4f0f-83d6-5e82dc52ba4a",
+      "category_id": 1,
+      "created_at": "2026-04-09T11:17:15.787Z"
+    },
+    {
+      "user_id": "06d4700f-e820-4f0f-83d6-5e82dc52ba4a",
+      "category_id": 3,
+      "created_at": "2026-04-09T11:17:15.787Z"
+    },
+    {
+      "user_id": "06d4700f-e820-4f0f-83d6-5e82dc52ba4a",
+      "category_id": 7,
+      "created_at": "2026-04-09T11:17:15.787Z"
+    },
+    {
+      "user_id": "06d4700f-e820-4f0f-83d6-5e82dc52ba4a",
+      "category_id": 8,
+      "created_at": "2026-04-09T11:17:15.787Z"
+    },
+    {
+      "user_id": "5e2fdec2-7d73-4203-839c-5ec8c451c267",
+      "category_id": 8,
+      "created_at": "2026-04-19T17:04:42.949Z"
+    },
+    {
+      "user_id": "70ef4b75-a054-4549-8d4a-27494afc2d87",
+      "category_id": 4,
+      "created_at": "2026-04-19T17:08:17.988Z"
+    },
+    {
+      "user_id": "6e6d59a0-0c1f-4b31-ab2a-cd4c94e58b09",
+      "category_id": 7,
+      "created_at": "2026-04-29T18:08:12.508Z"
+    },
+    {
+      "user_id": "6e6d59a0-0c1f-4b31-ab2a-cd4c94e58b09",
+      "category_id": 4,
+      "created_at": "2026-04-29T18:08:12.508Z"
+    },
+    {
+      "user_id": "a9e4f0aa-afce-4800-819c-73435f3201a6",
+      "category_id": 7,
+      "created_at": "2026-04-29T18:10:12.598Z"
+    },
+    {
+      "user_id": "a9e4f0aa-afce-4800-819c-73435f3201a6",
+      "category_id": 4,
+      "created_at": "2026-04-29T18:10:12.598Z"
+    },
+    {
+      "user_id": "8dd4acb4-a8c6-4596-bec1-8115586c226d",
+      "category_id": 4,
+      "created_at": "2026-04-29T22:58:37.009Z"
+    },
+    {
+      "user_id": "8dd4acb4-a8c6-4596-bec1-8115586c226d",
+      "category_id": 6,
+      "created_at": "2026-04-29T22:58:37.009Z"
+    },
+    {
+      "user_id": "8dd4acb4-a8c6-4596-bec1-8115586c226d",
+      "category_id": 5,
+      "created_at": "2026-04-29T22:58:37.009Z"
+    },
+    {
+      "user_id": "8dd4acb4-a8c6-4596-bec1-8115586c226d",
+      "category_id": 7,
+      "created_at": "2026-04-29T22:58:37.009Z"
+    },
+    {
+      "user_id": "8dd4acb4-a8c6-4596-bec1-8115586c226d",
+      "category_id": 8,
+      "created_at": "2026-04-29T22:58:37.009Z"
+    },
+    {
+      "user_id": "8dd4acb4-a8c6-4596-bec1-8115586c226d",
+      "category_id": 1,
+      "created_at": "2026-04-29T22:58:37.009Z"
+    },
+    {
+      "user_id": "8dd4acb4-a8c6-4596-bec1-8115586c226d",
+      "category_id": 3,
+      "created_at": "2026-04-29T22:58:37.009Z"
+    },
+    {
+      "user_id": "8dd4acb4-a8c6-4596-bec1-8115586c226d",
+      "category_id": 2,
+      "created_at": "2026-04-29T22:58:37.009Z"
+    },
+    {
+      "user_id": "97103944-cd1c-4221-bc5d-51f763ac3c0b",
+      "category_id": 5,
+      "created_at": "2026-04-30T00:18:08.676Z"
+    },
+    {
+      "user_id": "97103944-cd1c-4221-bc5d-51f763ac3c0b",
+      "category_id": 8,
+      "created_at": "2026-04-30T00:18:08.676Z"
+    },
+    {
+      "user_id": "97103944-cd1c-4221-bc5d-51f763ac3c0b",
+      "category_id": 2,
+      "created_at": "2026-04-30T00:18:08.676Z"
+    },
+    {
+      "user_id": "d91261cf-0cc7-4f4d-99f0-72a5f30ee259",
+      "category_id": 1,
+      "created_at": "2026-04-30T02:06:12.764Z"
+    },
+    {
+      "user_id": "d91261cf-0cc7-4f4d-99f0-72a5f30ee259",
+      "category_id": 2,
+      "created_at": "2026-04-30T02:06:12.764Z"
+    },
+    {
+      "user_id": "4a8fb781-c65d-4592-a36f-d583a40ef136",
+      "category_id": 1,
+      "created_at": "2026-04-30T02:07:36.124Z"
+    },
+    {
+      "user_id": "4a8fb781-c65d-4592-a36f-d583a40ef136",
+      "category_id": 2,
+      "created_at": "2026-04-30T02:07:36.124Z"
+    },
+    {
+      "user_id": "4a8fb781-c65d-4592-a36f-d583a40ef136",
+      "category_id": 3,
+      "created_at": "2026-04-30T02:07:36.124Z"
+    },
+    {
+      "user_id": "4a8fb781-c65d-4592-a36f-d583a40ef136",
+      "category_id": 4,
+      "created_at": "2026-04-30T02:07:36.124Z"
+    },
+    {
+      "user_id": "2b55e6d9-9b79-4b5a-a249-3dd91a8c682c",
+      "category_id": 7,
+      "created_at": "2026-04-30T02:58:12.994Z"
+    },
+    {
+      "user_id": "2b55e6d9-9b79-4b5a-a249-3dd91a8c682c",
+      "category_id": 4,
+      "created_at": "2026-04-30T02:58:12.994Z"
+    }
+  ]
+}
